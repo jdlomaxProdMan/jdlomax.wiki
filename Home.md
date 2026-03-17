@@ -13,6 +13,14 @@ I've created, or managed creation of a number of tools for product marketing and
 ## Content Generation
 
 ### Quick LinkedIn Posts
+
 ### Youtube Transcripts: A Process to Create a Quick Summary / Link Post
 
-## Website Analysis (Expertise Content)
+## Vision AI
+### Annotation Demo
+
+Almond Interactive YouTube Channel
+
+## Website Analysis 
+
+### Keyword Analysis
