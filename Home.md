@@ -1,1 +1,16 @@
-Welcome to the jdlomax wiki!
+## Welcome
+
+I've created, or managed creation of a number of tools for product marketing and product management processes.  A lot were developed between August 2025, and now, all for different processes.  I use Claude Cowork, Google Gemini and Google NotebookLM (sometimes in combination, best-app-for-the task approach):
+
+## Competitive Analysis
+### Content Gathering
+### Comparisons
+
+### Useful Prompts
+
+## Content Generation
+
+### Quick LinkedIn Posts
+### Youtube Transcripts: A Process to Create a Quick Summary / Link Post
+
+## Website Analysis (Expertise Content)
