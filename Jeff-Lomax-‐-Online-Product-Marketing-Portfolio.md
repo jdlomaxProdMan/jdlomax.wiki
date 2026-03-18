@@ -1,4 +1,4 @@
-A handful of product marketing content samples, various channels
+## A sample of my product marketing work
 
 ### YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
