@@ -34,9 +34,8 @@ Everything I've published in this github is free to use.
 ## Vision AI
 ### Annotation Demo
 
-see it in action here: https://youtu.be/qvveKX5x3y4
+[Demo: Annotation for Vision AI Supervised Learning](https://github.com/jdlomaxProdMan/Vision-AI-Annotation-Demo) - Created in Claude Cowork, simple illustration of how human-led supervised learning launches or improves machine learning in vision applications. See it in action here: https://youtu.be/qvveKX5x3y4
 
-
-## Website Analysis 
+## Website Traffic Analysis 
 
 ### Keyword Analysis
