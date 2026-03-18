@@ -15,9 +15,11 @@ Everything I've done is free to use.
 ### Content Gathering
 [Competitor Blog Post Summary](https://github.com/jdlomaxProdMan/Competitor-Blog-Post-Summary) - An automated process, that can be scheduled, to capture last seven days of blog posts from competitor websites (Created in Claude Cowork).
 
-[Competitor LinkedIn Post Summary](https://github.com/jdlomaxProdMan/Competitor-Blog-Post-Summary) - Similar to blog post capture, an automated process, that can be scheduled, to capture last seven days of LinkedIn posts from competitors (Created in Claude Cowork).
+[Competitor LinkedIn Post Summary](https://github.com/jdlomaxProdMan/Competitor-LinkedIn-Post-Summary) - Similar to blog post capture, an automated process, that can be scheduled, to capture last seven days of LinkedIn posts from competitors (Created in Claude Cowork).
 
 ### Comparisons
+
+[Competitor Comparison Process](https://fizyr/com)Prompt Library used in Google Gemini and Google NotebookLM to provide competitor summaries and comparisons.
 
 ### Useful Prompts
 
