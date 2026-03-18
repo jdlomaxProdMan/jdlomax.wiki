@@ -14,14 +14,14 @@ Most of the videos on the Fizyr channel are produced by Product Marketing team, 
 
 Website - Content Developed to Communicate Product Capabilities, Go-To-Market
 
-[Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
+* [Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
 
 White Papers
 
 Case Studies I've Authored or Edited or Managed
 
 Blog Posts I've Authored
-[Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
+* [Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
 
 ### Events
 
