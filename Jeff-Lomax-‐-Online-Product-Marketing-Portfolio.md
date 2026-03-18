@@ -31,9 +31,12 @@ Expert Interview
 
 ### Events
 
+[2025 Automation & Robotics Conference](https://www.youtube.com/watch?v=TG0qz1N6GVM) - Delft, The Netherlands, partner-focused robotics conference from leading vision AI provider for automation, acted a lead project manager for event.
 
 ### Partner Marketing
 AWL, Zivid, Yaskawa
+
+https://www.rockingrobots.com/page/2/?s=fizyr
 
 ### Documentation & Training
 archbee fizyr
