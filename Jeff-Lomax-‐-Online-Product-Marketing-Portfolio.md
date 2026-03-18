@@ -1,6 +1,6 @@
 A handful of product marketing content, various channels
 
-## YouTube
+## YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
 [Automation Case Study with Arvato](https://youtu.be/qzmDmMU541g) - Arvato's first depalletizing robot with Vision AI, partner co-marketing
 
@@ -8,7 +8,9 @@ A handful of product marketing content, various channels
 
 [Food Handling Mini-Use Case Automation](https://youtu.be/JE2lReupJNU)
 
-## Website
+## Website - Content Developed to Communicate Product Capabilities, Go-To-Market
+
+[Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
 
 ## Documentation
 archbee fizyr
