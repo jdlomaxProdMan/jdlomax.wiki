@@ -25,6 +25,10 @@ Blog Posts I've Authored
 
 ### Events
 
+
+### Partner Marketing
+AWL, Zivid, Yaskawa
+
 ### Documentation & Training
 archbee fizyr
 
