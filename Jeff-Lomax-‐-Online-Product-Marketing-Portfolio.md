@@ -26,6 +26,9 @@ Sample of Blog Posts I've Authored
 Webinars
 [Deploying a Reliable Singulation and Item Picking Solution with 3D Vision](https://zivid.wistia.com/medias/mxrasrk0m8) - Coordinated with Zivid (industrial camera vendor), strategy and script production.
 
+Expert Interview
+[Beyond Human Limits](https://www.youtube.com/watch?v=FzEZAuXvP60) - Interview white paper author on complexities of return on investment in robotics project
+
 ### Events
 
 
