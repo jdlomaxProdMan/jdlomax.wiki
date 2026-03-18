@@ -23,6 +23,9 @@ Case Studies I've Authored, Edited or Managed
 Sample of Blog Posts I've Authored
 * [Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
 
+Webinars
+[Deploying a Reliable Singulation and Item Picking Solution with 3D Vision](https://zivid.wistia.com/medias/mxrasrk0m8) - Coordinated with Zivid (industrial camera vendor), strategy and script production.
+
 ### Events
 
 
