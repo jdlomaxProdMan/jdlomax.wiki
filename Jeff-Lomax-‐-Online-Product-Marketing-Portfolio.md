@@ -17,7 +17,10 @@ Most of the videos on the Fizyr channel are produced by Product Marketing team, 
 ### Content
 White Papers
 Case Studies
-Blog Posts
+
+#### Blog Posts
+
+https://www.fizyr.com/news/edge-computing-for-automation
 
 ### Events
 
