@@ -21,7 +21,7 @@ Everything I've published in this github is free to use.
 
 ### Comparisons
 
-[Competitor Comparison Process](https://fizyr/com)Prompt Library used in Google Gemini and Google NotebookLM to provide competitor summaries and comparisons.
+[Competitor Comparison Process](https://fizyr/com) - Prompt Library used in Google Gemini and Google NotebookLM to provide competitor summaries and comparisons.
 
 ### AI Prompts for Marketing Insights
 
