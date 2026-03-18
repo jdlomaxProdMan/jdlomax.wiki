@@ -18,9 +18,9 @@ Website - Content Developed to Communicate Product Capabilities, Go-To-Market
 
 White Papers
 
-Case Studies I've Authored or Edited or Managed
+Case Studies I've Authored, Edited or Managed
 
-Blog Posts I've Authored
+Sample of Blog Posts I've Authored
 * [Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
 
 ### Events
