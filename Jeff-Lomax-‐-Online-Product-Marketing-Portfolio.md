@@ -1,4 +1,4 @@
-## A sample of my product marketing work
+## A Sample of My Product Marketing Work
 
 ### YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
