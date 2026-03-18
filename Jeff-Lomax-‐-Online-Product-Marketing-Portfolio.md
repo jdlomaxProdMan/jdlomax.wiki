@@ -10,17 +10,18 @@ Most of the videos on the Fizyr channel are produced by Product Marketing team, 
 
 [Food Handling Mini-Use Case Automation](https://youtu.be/JE2lReupJNU)
 
-### Website - Content Developed to Communicate Product Capabilities, Go-To-Market
+### Content
+
+Website - Content Developed to Communicate Product Capabilities, Go-To-Market
 
 [Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
 
-### Content
 White Papers
-Case Studies
 
-#### Blog Posts
+Case Studies I've Authored or Edited or Managed
 
-https://www.fizyr.com/news/edge-computing-for-automation
+Blog Posts I've Authored
+[Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
 
 ### Events
 
