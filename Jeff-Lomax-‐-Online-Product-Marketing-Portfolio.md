@@ -1,8 +1,8 @@
-A handful of product marketing content, various channels
+A handful of product marketing content samples, various channels
 
-## YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
+### YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
-Most of the videos on the Fizyr channel are produced by Product Marketing team, sometimes coordinating with partners.
+Most of the videos on the Fizyr channel are produced by Product Marketing team, sometimes coordinated with partners.
 
 [Automation Case Study with Arvato](https://youtu.be/qzmDmMU541g) - Arvato's first depalletizing robot with Vision AI, partner co-marketing
 
@@ -10,12 +10,17 @@ Most of the videos on the Fizyr channel are produced by Product Marketing team, 
 
 [Food Handling Mini-Use Case Automation](https://youtu.be/JE2lReupJNU)
 
-## Website - Content Developed to Communicate Product Capabilities, Go-To-Market
+### Website - Content Developed to Communicate Product Capabilities, Go-To-Market
 
 [Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
 
+### Content
+White Papers
+Case Studies
+Blog Posts
+
 ### Events
 
-## Documentation
+### Documentation & Training
 archbee fizyr
 
