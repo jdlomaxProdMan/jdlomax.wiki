@@ -1,5 +1,5 @@
 ## A Sample of My Product Marketing Work
-
+***
 ### YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
 Most of the videos on the Fizyr channel are produced by Product Marketing team, sometimes coordinated with partners.
