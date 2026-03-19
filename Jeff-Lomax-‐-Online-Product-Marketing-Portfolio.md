@@ -2,16 +2,17 @@
 ***
 I've produced, or managed production of, a large number of slide decks, product sell sheets, partner co-marketing materials, but also produced other resources that are currently online.  A few examples are listed below.
 
-
 ## YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
 Most of the videos on the Fizyr channel are produced by Product Marketing team, sometimes coordinated with partners.
+
+[Fizyr YouTube Channel](https://www.youtube.com/channel/UCHUAApRJc1lcKteGwc1Ki0w)
 
 [Automation Case Study with Arvato](https://youtu.be/qzmDmMU541g) - Arvato's first depalletizing robot with Vision AI, partner co-marketing
 
 [Automation Event Intro with Meiko & Yaskawa](https://youtu.be/udDEof-tZJY) - German language overview of industrial kitchen automation from Meiko, with Yaskawa robotic arm
 
-[Food Handling Mini-Use Case Automation](https://youtu.be/JE2lReupJNU)
+[Food Handling Mini-Use Case Automation](https://youtu.be/JE2lReupJNU) - There are a a dozen or so of these, produced for the Fizyr.com re-launch in Fall of 2025, but also published on Fizyr YouTube Channel
 
 ## Content
 
