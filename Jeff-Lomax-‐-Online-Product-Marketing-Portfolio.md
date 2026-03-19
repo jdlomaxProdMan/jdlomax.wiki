@@ -40,16 +40,15 @@ https://www.fizyr.com/news/fizyr-3-beta-vision-robotics
 
 [2025 Automation & Robotics Conference](https://www.youtube.com/watch?v=TG0qz1N6GVM) - Delft, The Netherlands, partner-focused robotics conference from leading vision AI provider for automation, acted a lead project manager for event.
 
-### Partner Marketing
-AWL, Zivid, Yaskawa
+### Partner Marketing / External Vendor Projects
 
-https://awl.nl/news/zivid-awl-and-fizyr-team-up-at-automate/
+[Event Collaboration at Automate Event with AWL](https://awl.nl/news/zivid-awl-and-fizyr-team-up-at-automate/)
 
+[Fizyr OS Vision AI, Vanderlande & AWL: DHL Madrid Installation Video](https://www.youtube.com/watch?v=WNYB50PVAUM)
 
-![Fizyr OS Vision AI, Vanderlande & AWL: DHL Madrid Installation Video](https://www.youtube.com/watch?v=WNYB50PVAUM)
-https://www.youtube.com/watch?v=WNYB50PVAUM
+[Yaskawa Trailer Unloading Demo, Video Produced at Fizyr's 2024 Automation & Robotics Conference, Delft, The Netherlands, Oct 2024](https://www.youtube.com/watch?v=yPlEnVT2J1A)
 
-https://www.rockingrobots.com/page/2/?s=fizyr
+[Various Videos from *Rocking Robots*, a Dutch industry-specific video, news and content vendor](https://www.rockingrobots.com/page/2/?s=fizyr
 
 ### Documentation & Training
 archbee fizyr
