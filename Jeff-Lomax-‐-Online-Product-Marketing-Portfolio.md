@@ -55,5 +55,6 @@ https://www.fizyr.com/news/fizyr-3-beta-vision-robotics
 [Various Videos from *Rocking Robots*, a Dutch industry-specific video, news and content vendor](https://www.rockingrobots.com/page/2/?s=fizyr
 
 ### Documentation & Training
-archbee fizyr
+
+In progress: March / April 2026: Fizyr Technical Documentation Migration from Sharepoint to Archbee platform
 
