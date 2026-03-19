@@ -1,6 +1,6 @@
-## A Sample of My Product Marketing Work
+# A Sample of My Product Marketing Work
 ***
-### YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
+## YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
 Most of the videos on the Fizyr channel are produced by Product Marketing team, sometimes coordinated with partners.
 
@@ -10,23 +10,26 @@ Most of the videos on the Fizyr channel are produced by Product Marketing team, 
 
 [Food Handling Mini-Use Case Automation](https://youtu.be/JE2lReupJNU)
 
-### Content
+## Content
 
-Website - Content Developed to Communicate Product Capabilities, Go-To-Market
+### Website
+Content Developed to Communicate Product Capabilities, Go-To-Market
 
-* [Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
+[Fizyr Technology Overview](https://www.fizyr.com/technology) - Serves as a high-stakes "capabilities pitch" designed to position their vision software as the essential "brain" for modern robotic automation.
 
-White Papers
+### White Papers
 
-Case Studies I've Authored, Edited or Managed
+### Case Studies I've Authored, Edited or Managed
+
+### Blog Posts
 
 Sample of Blog Posts I've Authored
 * [Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
 
-Webinars
+### Webinars
 [Deploying a Reliable Singulation and Item Picking Solution with 3D Vision](https://zivid.wistia.com/medias/mxrasrk0m8) - Coordinated with Zivid (industrial camera vendor), strategy and script production.
 
-Expert Interview
+### Expert Interview
 [Beyond Human Limits](https://www.youtube.com/watch?v=FzEZAuXvP60) - Interview white paper author on complexities of return on investment in robotics project
 
 ### Events
