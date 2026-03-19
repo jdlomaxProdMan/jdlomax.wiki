@@ -39,6 +39,12 @@ Sample of Blog Posts I've Authored
 ### Partner Marketing
 AWL, Zivid, Yaskawa
 
+https://awl.nl/news/zivid-awl-and-fizyr-team-up-at-automate/
+
+
+![Fizyr OS Vision AI, Vanderlande & AWL: DHL Madrid Installation Video](https://www.youtube.com/watch?v=WNYB50PVAUM)
+https://www.youtube.com/watch?v=WNYB50PVAUM
+
 https://www.rockingrobots.com/page/2/?s=fizyr
 
 ### Documentation & Training
