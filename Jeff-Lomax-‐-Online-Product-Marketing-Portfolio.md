@@ -19,12 +19,16 @@ Content Developed to Communicate Product Capabilities, Go-To-Market
 
 ### White Papers
 
+[Automation ROI - Primary Editor, Fact-Checking](https://fizyr-7209475.hs-sites.com/get-roi-jan2025?__hstc=49843385.bd4b620eb01d899d5edd2fb92a0d4984.1773927839639.1773951530737.1773953638449.4&__hssc=49843385.3.1773953638449&__hsfp=b12febfffba0496a50eff06ed711b67b)
+
 ### Case Studies I've Authored, Edited or Managed
 
 ### Blog Posts
 
-Sample of Blog Posts I've Authored
-* [Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
+Sample of Blog Posts I've Authored - Product, Industry & Technical Expertise Focus
+[Edge Computing / Cloud Computing Pros & Cons](https://www.fizyr.com/news/edge-computing-for-automation)
+
+https://www.fizyr.com/news/fizyr-3-beta-vision-robotics
 
 ### Webinars
 [Deploying a Reliable Singulation and Item Picking Solution with 3D Vision](https://zivid.wistia.com/medias/mxrasrk0m8) - Coordinated with Zivid (industrial camera vendor), strategy and script production.
