@@ -59,7 +59,7 @@ A few projects utilizing AI to product competitive analysis:
 
 [Yaskawa Trailer Unloading Demo, Video Produced at Fizyr's 2024 Automation & Robotics Conference, Delft, The Netherlands, Oct 2024](https://www.youtube.com/watch?v=yPlEnVT2J1A)
 
-[Various Videos from *Rocking Robots*, a Dutch industry-specific video, news and content vendor](https://www.rockingrobots.com/page/2/?s=fizyr
+[Various Videos from *Rocking Robots*, a Dutch industry-specific video, news and content vendor](https://www.rockingrobots.com/page/2/?s=fizyr)
 
 ### Documentation & Training
 
