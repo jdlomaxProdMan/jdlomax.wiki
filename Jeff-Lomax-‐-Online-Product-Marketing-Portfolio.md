@@ -27,7 +27,7 @@ Content Developed to Communicate Product Capabilities, Go-To-Market
 
 [Automation ROI - Primary Editor, Fact-Checking](https://fizyr-7209475.hs-sites.com/get-roi-jan2025?__hstc=49843385.bd4b620eb01d899d5edd2fb92a0d4984.1773927839639.1773951530737.1773953638449.4&__hssc=49843385.3.1773953638449&__hsfp=b12febfffba0496a50eff06ed711b67b)
 
-### Case Studies I've Authored, Edited or Managed
+[Cascade Learning in Vision AI, Fizyr's Technology Approach](https://www.fizyr.com/news/want-to-know-our-secret)
 
 ### Blog Posts
 
