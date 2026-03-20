@@ -47,6 +47,8 @@ A few projects utilizing AI to product competitive analysis:
 ### Expert Interview
 [Beyond Human Limits](https://www.youtube.com/watch?v=FzEZAuXvP60) - Interview white paper author on complexities of return on investment in robotics project
 
+[Optimizing Rail Shipping with Technology](https://www.youtube.com/watch?v=1XmZzR7ijww)
+
 ### Events
 
 [2025 Automation & Robotics Conference](https://www.youtube.com/watch?v=TG0qz1N6GVM) - Delft, The Netherlands, partner-focused robotics conference from leading vision AI provider for automation, acted a lead project manager for event.
