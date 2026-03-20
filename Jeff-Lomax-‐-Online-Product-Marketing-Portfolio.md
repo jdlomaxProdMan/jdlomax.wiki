@@ -2,7 +2,7 @@
 ***
 I've produced, or managed production of, a large number of slide decks, product sell sheets, partner co-marketing materials, but also produced other resources that are currently online.  A few examples are listed below.
 
-[Backlink to wiki overview of product marketing AI projects]()
+[Backlink to wiki overview of product marketing AI projects](https://github.com/jdlomaxProdMan/jdlomax/wiki/Main-Page:-Jeff-Lomax)
 
 ## YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
