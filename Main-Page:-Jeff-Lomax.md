@@ -29,7 +29,7 @@ Everything I've published in this github is free to use.
 
 ### Quick LinkedIn Posts
 
-### Youtube Transcripts: A Process to Create a Quick Summary / Posts Content
+### [Youtube Transcripts: A Process to Create a Quick Summary / Posts Content](https://github.com/jdlomaxProdMan/YouTube-Bulk-Transcript-Downloader)
 
 ## Vision AI
 ### Annotation Demo
