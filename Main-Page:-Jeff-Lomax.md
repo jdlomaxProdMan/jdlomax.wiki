@@ -41,3 +41,4 @@ Everything I've published in this github is free to use.
 [Library of AI Prompts and Tools Used for AEO & SEO Optimization for Websites](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki)
 
 ### Keyword Analysis
+working, need to load
