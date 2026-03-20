@@ -34,6 +34,11 @@ Sample of Blog Posts I've Authored - Product, Industry & Technical Expertise Foc
 
 https://www.fizyr.com/news/fizyr-3-beta-vision-robotics
 
+### Competitor Analysis
+A few projects utilizing AI to product competitive analysis:
+
+[Competitor Comparison Process](https://github.com/jdlomaxProdMan/Competitor-Summaries/tree/main) - Prompt Library used in Google Gemini and Google NotebookLM to provide competitor summaries and comparisons.  Can be used to compare any B2B software company to a specific competitor.
+
 ### Webinars
 [Deploying a Reliable Singulation and Item Picking Solution with 3D Vision](https://zivid.wistia.com/medias/mxrasrk0m8) - Coordinated with Zivid (industrial camera vendor), strategy and script production.
 
