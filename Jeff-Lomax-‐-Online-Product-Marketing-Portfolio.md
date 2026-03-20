@@ -2,6 +2,8 @@
 ***
 I've produced, or managed production of, a large number of slide decks, product sell sheets, partner co-marketing materials, but also produced other resources that are currently online.  A few examples are listed below.
 
+[Backlink to wiki overview of product marketing AI projects]()
+
 ## YouTube - Videos Produced to Display Partnership Wins or Product Capabilities
 
 Most of the videos on the Fizyr channel are produced by Product Marketing team, sometimes coordinated with partners.
