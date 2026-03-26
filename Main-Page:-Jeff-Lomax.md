@@ -43,4 +43,5 @@ Everything I've published in this github is free to use.
 [Library of AI Prompts and Tools Used for AEO & SEO Optimization for Websites](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki)
 
 ### Keyword Analysis
-working, need to load
+
+Built Google Analytics data analysis in Claude Cowork, downloads { timeframe } of traffic sourced from AEO, SEO, GEO, aligns with favored keywords, outputs recommendations for keyword improvements on existing website pages (Fizyr.com).  Finalizing, will upload soon.
