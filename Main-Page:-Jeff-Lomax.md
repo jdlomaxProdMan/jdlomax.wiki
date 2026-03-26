@@ -36,6 +36,8 @@ Everything I've published in this github is free to use.
 
 [Demo: Annotation for Vision AI Supervised Learning](https://github.com/jdlomaxProdMan/Vision-AI-Annotation-Demo) - Created in Claude Cowork, simple illustration of how human-led supervised learning launches or improves machine learning in vision applications. See it in action here: https://youtu.be/qvveKX5x3y4
 
+[Proposed: Design for Mobile Vision AI Demo for Events, Visitors](https://github.com/jdlomaxProdMan/mobile-vision-AI-demo)
+
 ## Website
 
 [Library of AI Prompts and Tools Used for AEO & SEO Optimization for Websites](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki)
