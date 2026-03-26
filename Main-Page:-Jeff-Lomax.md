@@ -7,7 +7,7 @@ Some projects here can be used in any industry, some are specific to the compani
 
 I've created, or managed creation of a number of tools for product marketing and product management processes.  A lot were developed between August 2025, and now, all for different processes or sub-tasks.  I use Claude Cowork, Google Gemini and Google NotebookLM (sometimes in combination, best-app-for-the task approach).
 
-[My Product Marketing Portfolio](https://github.com/jdlomaxProdMan/jdlomax/wiki/Jeff-Lomax-%E2%80%90-Online-Product-Marketing-Portfolio) - Samples of my work, online
+My Product Marketing portfolio is here, a Notion Wiki page[here](https://invented-fear-64f.notion.site/Jeff-Lomax-Product-Marketing-Portfolio-32d39af8ec3d80ac939ce7927b2ee781)
 
 Everything I've published in this github is free to use.
 
